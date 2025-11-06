@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farid Iskandar Najidi - Resume</title>
+    <style>
+        :root {
+            --primary-color: #40E0D0; /* Turquoise */
+            --secondary-color: #2a9d8f;
+            --dark-color: #264653;
+            --light-color: #f8f9fa;
+            --text-color: #333;
+            --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        header {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 3rem 0;
+            text-align: center;
+            box-shadow: var(--shadow);
+        }
+        
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 5px solid white;
+            margin: 0 auto 1.5rem;
+            background-color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            color: var(--primary-color);
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .tagline {
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+        }
+        
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        section {
+            background-color: white;
+            margin: 2rem 0;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+        }
+        
+        h2 {
+            color: var(--secondary-color);
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--primary-color);
+        }
+        
+        .education-item, .project-item, .experience-item, .activity-item {
+            margin-bottom: 1.5rem;
+        }
+        
+        .education-item h3, .project-item h3, .experience-item h3 {
+            color: var(--dark-color);
+        }
+        
+        .date {
+            color: var(--secondary-color);
+            font-style: italic;
+            margin-bottom: 0.5rem;
+        }
+        
+        .skills-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+        
+        .skill-category {
+            margin-bottom: 1.5rem;
+        }
+        
+        .skill-category h4 {
+            color: var(--secondary-color);
+            margin-bottom: 0.5rem;
+        }
+        
+        .skill-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+        
+        .skill-tag {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+        
+        .references {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+        
+        .reference-item {
+            flex: 1;
+            min-width: 250px;
+            background-color: var(--light-color);
+            padding: 1.5rem;
+            border-radius: 8px;
+            border-left: 4px solid var(--primary-color);
+        }
+        
+        footer {
+            background-color: var(--dark-color);
+            color: white;
+            text-align: center;
+            padding: 1.5rem 0;
+            margin-top: 2rem;
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .contact-info {
+                flex-direction: column;
+                align-items: center;
+                gap: 0.5rem;
+            }
+            
+            .skills-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="profile-img">
+                <i>FN</i>
+            </div>
+            <h1>FARID ISKANDAR NAJIDI BIN SULAIMAN NAJIDI</h1>
+            <p class="tagline">Internship | Bachelor of Computer Science</p>
+            <p>MARA, University of Technology, Tapah Road</p>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i>📱</i>
+                    <span>1-60-1112574654</span>
+                </div>
+                <div class="contact-item">
+                    <i>✉️</i>
+                    <span>aboom2003@gmail.com</span>
+                </div>
+                <div class="contact-item">
+                    <i>📍</i>
+                    <span>Bukit Kayu Hitam, Kedah</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <section id="profile">
+            <h2>Profile</h2>
+            <p>I am a Bachelor of Computer Science (Hons.) who would like to have an internship position beginning on 17 September 2025 to 22 December 2025. I love technology and I am willing to work in an active and team-oriented company. Being interested in Software Developer, Front-End Website Developer, UI/UX Mobile Application Developer, and Software Engineering, I am eager to develop in these directions and become a member of a progressive team.</p>
+            <p>During my learning, I have been able to have a practical experience in creating applications and websites to address real life issues. My final year project was the creation of a mobile app with Flutter and Firebase, which enhanced my technical expertise as well as my interest in developing effective digital products. I am excited about the learning experience with experienced workers, making a meaningful contribution, and developing as a future tech professional.</p>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <div class="education-item">
+                <h3>Bachelor of Computer Science (Hons.), MARA, University of Technology, Tapah Road</h3>
+                <p class="date">October 2022 – Present</p>
+                <p>CGPA: 3.58</p>
+            </div>
+            <div class="education-item">
+                <h3>Physical Science, Kedah Matriculation College, Changlun</h3>
+                <p class="date">July 2021 – July 2022</p>
+                <p>CGPA: 3.83 | MUET: Band 4</p>
+            </div>
+            <div class="education-item">
+                <h3>Sijil Pelajaran Malaysia (SPM), SMK Hosba, Napoh</h3>
+                <p class="date">January 2019 – February 2021</p>
+                <p>SPM: 4A 3B</p>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+            <div class="project-item">
+                <h3>Data Visualization and Monitoring Profit Analysis for Laundry Business using Mobile Application</h3>
+                <p>An application that allows laundry business owners to easily record and manage financial data</p>
+                <ul>
+                    <li>An ongoing final-year project to monitor and visualize profit for franchise laundry business</li>
+                    <li>Assist admin to manage data by many branches of franchise</li>
+                    <li>Technology Used: Android Studio, Flutter, Dart, Firebase Firestore, Firebase Authentication and Firebase Storage</li>
+                </ul>
+            </div>
+            <div class="project-item">
+                <h3>HomeBase Tapah Website</h3>
+                <p>Home rental system designed to provide a seamless and efficient way for residents and visitors in Tapah, Perak</p>
+                <ul>
+                    <li>A user-friendly platform that allows renters to easily search and book rental properties</li>
+                    <li>Provide property owners with tools to effectively market and manage their rental properties</li>
+                    <li>Technology Used: JavaScript, CSS, HTML, Eclipse</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="experience">
+            <h2>Working Experience</h2>
+            <div class="experience-item">
+                <h3>Data Entry Assistant at Zurich Takaful Malaysia Berhad, Bukit Kayu Hitam</h3>
+                <p class="date">2021</p>
+                <ul>
+                    <li>Support front-desk staff with customer queries related to insurance</li>
+                    <li>Assist in preparing and printing cross-border Takaful insurance document</li>
+                    <li>Organize physical or digital filling of submitted documents</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Technical Skills and Interests</h2>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h4>Languages</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Dart</span>
+                        <span class="skill-tag">C++</span>
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">HTML</span>
+                        <span class="skill-tag">CSS</span>
+                        <span class="skill-tag">JavaScript</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h4>Web Dev Tools</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Eclipse</span>
+                        <span class="skill-tag">VsCode</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h4>App Dev Tools</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Android Studio</span>
+                        <span class="skill-tag">VsCode</span>
+                        <span class="skill-tag">Flutter</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h4>Cloud/Databases</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">MongoDB</span>
+                        <span class="skill-tag">Firebase</span>
+                        <span class="skill-tag">MySQL</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h4>Relevant Coursework</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Data Structures & Algorithms</span>
+                        <span class="skill-tag">Operating Systems</span>
+                        <span class="skill-tag">Object Oriented Programming</span>
+                        <span class="skill-tag">Enterprise Programming</span>
+                        <span class="skill-tag">Software Engineering</span>
+                        <span class="skill-tag">Mobile Programming</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h4>Areas of Interest</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">App & Web Design</span>
+                        <span class="skill-tag">Software Engineering</span>
+                        <span class="skill-tag">Software Development</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h4>Soft Skills</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Problem Solving</span>
+                        <span class="skill-tag">Self-learning</span>
+                        <span class="skill-tag">Adaptability</span>
+                        <span class="skill-tag">Teamwork</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="activities">
+            <h2>Extra-curricular Activities</h2>
+            <div class="activity-item">
+                <ul>
+                    <li>Exco Kerohanian at Bachelor of Computer Science society (BASCO)</li>
+                    <li>AJK Logistics at Tournament Esport (MLBB & Valorant) for UiTM Tapah</li>
+                    <li>Gold Medal at National Innovation and Invention Competition Through Exhibition (NIICE) 2020, Politeknik Sultan Abdul Halim Mu'adzam Shah</li>
+                    <li>Top 10 placement at World Taekwondo Malaysia Humanitarian and Refugee Run 2018, Jitra</li>
+                    <li>Achieved 3rd place in the Kubang Pasu District School Sports Council Volleyball Championship 2020</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="references">
+            <h2>References</h2>
+            <div class="references">
+                <div class="reference-item">
+                    <h3>Samsiah Binti Ahmad</h3>
+                    <p>Supervisor</p>
+                    <p>UiTM Tapah Campus</p>
+                    <p>Email: Samsi260@uitm.edu.my</p>
+                    <p>Phone: 019-4104055</p>
+                    <p>Office: 05-406 7364</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Farid Iskandar Najidi | All Rights Reserved</p>
+        </div>
+    </footer>
+</body>
+</html>
